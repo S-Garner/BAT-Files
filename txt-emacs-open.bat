@@ -1,0 +1,1 @@
+c:\windows\system32\wsl.exe -e /usr/bin/bash -c "emacs $(wslpath '%1')"
